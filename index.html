@@ -60,12 +60,13 @@ p{margin:0}
 .ticket-head small{color:var(--muted);font-size:.85rem}
 .steps{list-style:none;margin:1.25rem 0 0;padding:0;position:relative}
 .steps::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:var(--line)}
-.steps::after{content:"";position:absolute;left:7px;top:10px;width:2px;height:0;background:var(--gold);animation:fill 3.2s .4s ease-out forwards}
+.steps::after{content:"";position:absolute;left:7px;top:10px;width:2px;height:0;background:var(--gold);animation:fill 4.4s .4s ease-out forwards}
 @keyframes fill{to{height:calc(100% - 20px)}}
 .steps li{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:baseline;padding:.65rem 0;opacity:.35;animation:on .3s ease-out forwards}
 .steps li::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--bg-2);border:2px solid var(--line);position:relative;z-index:1;transform:translateY(3px);animation:dot .3s ease-out forwards;animation-delay:inherit}
-.steps li:nth-child(1){animation-delay:.4s}.steps li:nth-child(2){animation-delay:1.4s}
-.steps li:nth-child(3){animation-delay:2.4s}.steps li:nth-child(4){animation-delay:3.4s}
+.steps li:nth-child(1){animation-delay:.4s}.steps li:nth-child(2){animation-delay:1.3s}
+.steps li:nth-child(3){animation-delay:2.2s}.steps li:nth-child(4){animation-delay:3.1s}
+.steps li:nth-child(5){animation-delay:4s}.steps li:nth-child(6){animation-delay:4.9s}
 @keyframes on{to{opacity:1}}
 @keyframes dot{to{background:var(--gold);border-color:var(--gold)}}
 .steps b{font-weight:600;display:block}
@@ -289,10 +290,12 @@ a.card:hover{border-color:var(--gold);background:var(--bg-2)}
           <small>Example delivery</small>
         </div>
         <ol class="steps">
-          <li><div><b>Order placed</b><span>Tomatoes, pepper, onions, fresh fish</span></div><time>2:04 pm</time></li>
-          <li><div><b>Paddy at the market</b><span>Your trader packs and checks each item</span></div><time>2:10 pm</time></li>
-          <li><div><b>On the way</b><span>Sealed bag, Paddy in uniform</span></div><time>2:17 pm</time></li>
-          <li><div><b>Delivered to your door</b><span>Receipt sent to your phone</span></div><time>2:29 pm</time></li>
+          <li><div><b>Order confirmed</b><span>Tomatoes, pepper, onions, fresh fish · paid with Paystack</span></div><time>2:04 pm</time></li>
+          <li><div><b>Being prepared</b><span>Our Market Rep gathers and checks each item</span></div><time>2:06 pm</time></li>
+          <li><div><b>Paddy picked up</b><span>Bag sealed with the InMinutes seal</span></div><time>2:15 pm</time></li>
+          <li><div><b>On the way</b><span>Your Paddy is a few minutes away</span></div><time>2:17 pm</time></li>
+          <li><div><b>At your gate</b><span>You told your gate a Paddy was coming</span></div><time>2:27 pm</time></li>
+          <li><div><b>Delivered</b><span>Delivery code confirmed at handover</span></div><time>2:29 pm</time></li>
         </ol>
         <div class="ticket-foot"><span>Paid securely online</span><strong>Complete</strong></div>
       </aside>
@@ -319,7 +322,7 @@ a.card:hover{border-color:var(--gold);background:var(--bg-2)}
         <li><h3>Choose a store</h3><p>Pick a market trader, restaurant, grill spot, supermarket or pharmacy and add what you need.</p></li>
         <li><h3>Pay securely</h3><p>Pay with card, bank transfer or USSD. Payments are processed by Paystack.</p></li>
         <li><h3>We pick it up</h3><p>A trained Paddy collects your order and checks it matches what you paid for.</p></li>
-        <li><h3>Delivered</h3><p>Your order arrives at your door and you get a receipt on your phone.</p></li>
+        <li><h3>Delivered</h3><p>Follow your order in the app. At handover, give your Paddy your delivery code and your order is yours.</p></li>
       </ol>
     </div>
   </section>
